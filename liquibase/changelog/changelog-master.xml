@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <include file="changelog/001-create-roles.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/002-create-usuarios.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/003-create-usuario-roles.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/004-create-author.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/005-create-knowledge-areas.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/006-create-reviewer.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/007-create-reviewer-area.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/008-create-administrator.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/009-create-developer.sql" relativeToChangelogFile="false"/>
+</databaseChangeLog>
