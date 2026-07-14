@@ -13,6 +13,9 @@ services:
     
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    
+    networks:
+      - sirec_network
   
   redis:
     image: redis:8
@@ -23,7 +26,13 @@ services:
 
     volumes:
       - redis_data:/data
+    networks:
+      - sirec_network
 
 volumes:
   postgres_data:
   redis_data:
+
+networks:
+  sirec_network:
+    external: true

@@ -3,9 +3,6 @@
 --changeset guti:004-create-author
 CREATE TABLE author (
     uid INTEGER NOT NULL REFERENCES users(uid) ON DELETE CASCADE,
-    name VARCHAR(30) NOT NULL,
-    last_name VARCHAR(30) NOT NULL,
-    second_last_name VARCHAR(30),
     ORCID VARCHAR(50),
     institution VARCHAR(50) NOT NULL,
     address_street VARCHAR(50),
