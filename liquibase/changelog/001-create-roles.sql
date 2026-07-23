@@ -10,9 +10,9 @@ CREATE TABLE roles (
 
 --changeset guti:001-seed-roles
 INSERT INTO roles (name) VALUES 
-    ('autor'), 
-    ('revisor'),
-    ('administrador'),
+    ('author'), 
+    ('reviewer'),
+    ('administrator'),
     ('developer');
 
 --rollback DELETE FROM roles WHERE nombre IN ('autor', 'revisor', 'administrador', 'developer');
