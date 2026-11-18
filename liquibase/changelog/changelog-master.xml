@@ -15,4 +15,5 @@
     <include file="changelog/008-create-administrator.sql" relativeToChangelogFile="false"/>
     <include file="changelog/009-create-developer.sql" relativeToChangelogFile="false"/>
     <include file="changelog/010-create-project.sql" relativeToChangelogFile="false"/>
+    <include file="changelog/011-project-open-title-index.sql" relativeToChangelogFile="false"/>
 </databaseChangeLog>
